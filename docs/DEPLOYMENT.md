@@ -6,6 +6,8 @@ The static website is published at https://strzelcu.github.io/pogromcy-awarii/ f
 
 Under **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. The workflow in `.github/workflows/pages.yml` builds Jekyll with Ruby 3.3, uploads `_site/`, and publishes it to GitHub Pages on every push to `main`. It also supports manual dispatch.
 
+Pull requests run the Jekyll build for validation without publishing. Publication is restricted to `main`.
+
 The production URL configuration in `_config.yml` is:
 
 ```yaml
