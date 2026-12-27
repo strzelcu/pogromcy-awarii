@@ -1,6 +1,6 @@
 # Pogromcy awarii
 
-A responsive Jekyll website for the computer repair business at [pogromcyawarii.pl](https://pogromcyawarii.pl), migrated from WordPress. Project documentation is written in English; customer-facing content remains in Polish.
+A responsive, static Jekyll website for Pogromcy awarii, published at [strzelcu.github.io/pogromcy-awarii](https://strzelcu.github.io/pogromcy-awarii/). Project documentation is written in English; customer-facing content remains in Polish.
 
 ## Run locally
 
@@ -11,7 +11,7 @@ bundle install
 bundle exec jekyll serve --baseurl ""
 ```
 
-Open http://127.0.0.1:4000. The empty base URL makes local assets resolve from the server root. Production uses `/pogromcyawarii.pl` until the custom domain is configured.
+Open http://127.0.0.1:4000. The empty base URL makes local assets resolve from the server root. GitHub Pages uses `/pogromcy-awarii` as its production base path.
 
 ## Project structure
 
@@ -34,6 +34,6 @@ The reviews section displays automatically refreshed Google reviews through Elfs
 ## Documentation
 
 - [Development and validation](docs/DEVELOPMENT.md)
-- [GitHub Pages and custom domain setup](docs/DEPLOYMENT.md)
+- [GitHub Pages deployment](docs/DEPLOYMENT.md)
 
 Original content, photos, branding, and business details were migrated from the existing website. Confirm business details with the owner before changing them.

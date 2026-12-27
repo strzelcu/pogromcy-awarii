@@ -2,31 +2,25 @@
 
 ## GitHub Pages
 
-The repository is `strzelcu/pogromcyawarii.pl`. Enable hosting under **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+The static website is published at https://strzelcu.github.io/pogromcy-awarii/ from `strzelcu/pogromcy-awarii`, branch `main`.
 
-The workflow runs on pushes to `main` and supports manual dispatch. It builds with Ruby 3.3 and Jekyll, uploads the generated site, and deploys it through GitHub Pages. The build can pass while deployment fails if Pages has not been enabled.
+Under **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. The workflow in `.github/workflows/pages.yml` builds Jekyll with Ruby 3.3, uploads `_site/`, and publishes it to GitHub Pages on every push to `main`. It also supports manual dispatch.
 
-The initial project URL is https://strzelcu.github.io/pogromcyawarii.pl/. Its configuration is:
+The production URL configuration in `_config.yml` is:
 
 ```yaml
 url: https://strzelcu.github.io
-baseurl: /pogromcyawarii.pl
+baseurl: /pogromcy-awarii
 ```
 
-## Custom domain
+Keep images, stylesheets, scripts, and navigation links based on Jekyll's `relative_url` filter so they resolve beneath the project path. Canonical and Open Graph URLs use `absolute_url`.
 
-After validating the GitHub Pages version:
+This publication uses the GitHub Pages address directly. No custom domain, Node.js runtime, database, or Vercel deployment is needed.
 
-1. Set `url: https://pogromcyawarii.pl` and `baseurl: ""` in `_config.yml`.
-2. Add a root-level `CNAME` file containing `pogromcyawarii.pl`.
-3. Configure that custom domain in the repository's Pages settings.
-4. Update the domain's DNS using the current [GitHub custom domain documentation](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
-5. Preserve existing email-related MX and TXT records.
-6. Enable HTTPS once GitHub has issued the certificate.
-7. Check the homepage, navigation, images, canonical URL, and social metadata at the custom domain.
+## Verify publication
 
-Domain migration requires access to the DNS provider. Committing a CNAME file alone does not redirect traffic from the existing host.
+After the workflow succeeds, check the homepage, logo, slideshow, gallery, navigation, contact form, and canonical URL at the address above. The contact form prepares an email in the visitor's mail application; it does not submit data to a backend.
 
 ## Rollback
 
-Revert the relevant source commit and let the workflow rebuild. For a DNS migration, retain the previous hosting details until the new domain has been verified.
+Revert the relevant source commit and let the Pages workflow rebuild. Keep the repository name and configured base path in sync.

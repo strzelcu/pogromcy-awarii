@@ -1,7 +1,7 @@
 title: Pogromcy awarii
 description: Serwis komputerów i laptopów, oprogramowanie oraz odzyskiwanie danych. Strzelce Opolskie, Zawadzkie i Rożniątów.
 url: https://strzelcu.github.io
-baseurl: /pogromcyawarii.pl
+baseurl: /pogromcy-awarii
 lang: pl
 timezone: Europe/Warsaw
 exclude: [Gemfile, Gemfile.lock, README.md, docs, vendor, work]
